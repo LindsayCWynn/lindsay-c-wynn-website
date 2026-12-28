@@ -1,0 +1,498 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow"><meta name="description" content="AWKWARD — Chapter One: The Way Home. A novel in progress."><title>AWKWARD • Chapter One — The Way Home</title><style>
+:root{color-scheme:light;--paper:#f9f7f1;--paper2:#ede9dd;--ink:#262c29;--soft:#626c63;--line:#dbd9cb;--accent:#23584d;--honey:#a66738;--readsize:1.17rem}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:83px}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--paper);color:var(--ink);-webkit-font-smoothing:antialiased}a{color:inherit}button{font:inherit}.reading-progress{position:fixed;z-index:10;top:0;left:0;width:100%;height:3px;background:var(--line)}.reading-progress span{display:block;background:#b48650;height:100%;width:0}.masthead{position:sticky;top:0;z-index:9;background:var(--paper);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px clamp(20px,5vw,68px)}.wordmark{font-weight:800;letter-spacing:.21em;text-decoration:none;font-size:15px}.masthead small{color:var(--soft);font-size:12px;letter-spacing:.1em;text-transform:uppercase}.toolbar{display:flex;align-items:center;gap:5px}.toolbar button{background:transparent;color:var(--ink);border:1px solid var(--line);padding:7px 9px;border-radius:5px;cursor:pointer;min-width:38px}.toolbar button:hover{border-color:var(--accent)}.toolbar button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}.hero{max-width:1150px;margin:0 auto;padding:clamp(42px,7vw,96px) clamp(20px,5vw,60px) 28px;text-align:center}.eyebrow{font-size:.73rem;font-weight:700;color:var(--accent);letter-spacing:.19em;text-transform:uppercase;margin:0 0 20px}.hero h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(3.8rem,10vw,8.7rem);line-height:.89;font-weight:400;letter-spacing:-.065em;margin:0 0 20px}.hero h2{font-family:Georgia,'Times New Roman',serif;font-size:clamp(1.75rem,4.5vw,3.3rem);font-weight:400;margin:0 0 18px;letter-spacing:-.025em}.dek{color:var(--soft);font-size:.88rem;letter-spacing:.06em;line-height:1.7}.hero .start{display:inline-block;background:var(--accent);color:white;text-decoration:none;padding:12px 23px;border-radius:4px;font-weight:700;font-size:.86rem;margin:14px 0 23px}.hero .scene-art{margin:20px auto 0;width:100%}.scene-art{margin:44px 0 38px;display:block}.scene-art img{display:block;width:100%;height:auto;aspect-ratio:3 / 2;object-fit:cover;border-radius:4px;background:var(--paper2)}.scene-art figcaption{font-size:.72rem;letter-spacing:.09em;color:var(--soft);margin-top:10px;text-align:center}.story{max-width:780px;margin:0 auto;padding:30px clamp(22px,6vw,48px) 80px}.story p{font-family:Georgia,'Times New Roman',serif;font-size:var(--readsize);line-height:1.82;margin:0 0 1.2em;hyphens:auto}.story #scene-1>p:first-child:first-letter{float:left;font-size:4.2em;line-height:.79;margin:8px 10px 0 0;color:var(--accent)}.section-break{text-align:center;color:var(--honey);font-size:11px;letter-spacing:.18em;padding:25px 0 38px}.chapter-end{border-block:1px solid var(--line);padding:40px 22px;text-align:center;margin:65px 0 10px}.chapter-end span{font-size:.7rem;color:var(--accent);letter-spacing:.2em;text-transform:uppercase;font-weight:700}.chapter-end p{font-size:1.8rem;margin:15px 0 10px;line-height:1.3}.chapter-end a{font-size:.85rem;color:var(--accent);font-weight:700;text-underline-offset:4px}footer{border-top:1px solid var(--line);text-align:center;padding:24px;color:var(--soft);font-size:.75rem;letter-spacing:.05em}.night{color-scheme:dark;--paper:#1b2422;--paper2:#273330;--ink:#f1eee1;--soft:#b0c0b4;--line:#34443e;--accent:#b6d8c6;--honey:#d3b178}.night .hero .start{background:#b6d8c6;color:#13251f}@media(max-width:520px){.masthead{padding:13px 15px}.masthead small{display:none}.wordmark{font-size:13px}.toolbar button{padding:7px 8px}.hero{padding-top:45px}.story{padding-top:18px}.scene-art{margin:32px 0 26px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}@media print{.masthead,.reading-progress,.start,.toolbar,.chapter-end a{display:none}body{background:white;color:black}.story{max-width:100%;padding:0}.scene-art{break-inside:avoid}.hero{padding:15px 0}.hero h1{font-size:48pt}}
+
+/* Reader controls and book cover */
+:root{--readfont:Arial,Helvetica,sans-serif;--leading:1.48;--paragraph:.66em;--readsize:1.10rem}
+[hidden]{display:none!important}button,select,summary{font:inherit}button,summary{touch-action:manipulation}select{color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:5px;padding:7px 9px}select:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.story section p{font-family:var(--readfont);font-size:var(--readsize);line-height:var(--leading);margin:0 0 var(--paragraph);hyphens:none;overflow-wrap:break-word}.story #scene-1>p:first-child:first-letter{float:none;font-size:inherit;line-height:inherit;margin:0;color:inherit}.story section p.speaking{border-radius:3px;background:color-mix(in srgb,var(--accent) 12%,var(--paper));outline:3px solid color-mix(in srgb,var(--accent) 12%,var(--paper));scroll-margin-top:95px}
+.masthead{padding:12px clamp(15px,5vw,68px);gap:9px}.toolbar{gap:7px}.toolbar .listen-trigger{font-weight:700;background:var(--accent);color:var(--paper);padding:8px 12px;border-color:var(--accent);white-space:nowrap}.toolbar .listen-trigger span{font-size:.8em}.reader-settings{position:relative}.reader-settings summary{border:1px solid var(--line);border-radius:5px;padding:8px 10px;cursor:pointer;white-space:nowrap;font-size:.9rem;font-weight:600;list-style:none}.reader-settings summary::-webkit-details-marker{display:none}.reader-settings summary span{font-family:Georgia,serif;font-size:1.1em;margin-right:3px}.settings-panel{position:absolute;right:0;top:calc(100% + 10px);background:var(--paper);border:1px solid var(--line);border-radius:8px;box-shadow:0 8px 32px #0003;padding:16px;width:min(300px,calc(100vw - 30px));display:flex;flex-direction:column;gap:9px;font-size:.85rem;z-index:14}.settings-panel label,.settings-row>span{font-weight:700}.settings-panel select{width:100%;margin-bottom:7px}.settings-row{display:flex;align-items:center;justify-content:space-between;gap:10px}.settings-row button{min-height:38px}.settings-row>div{display:flex;gap:6px}
+.hero{padding-top:clamp(22px,5vw,60px)}.book-intro{display:grid;grid-template-columns:minmax(180px,260px) minmax(0,1fr);align-items:center;gap:clamp(20px,6vw,70px);max-width:820px;margin:0 auto 22px;text-align:left}.book-cover{display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;border-radius:3px 5px 5px 3px;box-shadow:4px 7px 20px #12231f38}.intro-text{min-width:0}.hero h1{font-size:clamp(3rem,8vw,6rem);margin:0 0 9px}.byline{text-transform:uppercase;letter-spacing:.16em;font-size:.8rem;font-weight:700;color:var(--soft);margin:0 0 25px}.hero h2{font-size:clamp(1.65rem,3.4vw,2.65rem);line-height:1.1;margin-bottom:12px}.hero .eyebrow{margin-bottom:12px}.hero .start,.secondary-start{margin:6px 0 0;border:1px solid var(--accent);font-size:.85rem;line-height:1.3;padding:12px 15px;border-radius:4px;text-decoration:none;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;white-space:nowrap}.intro-actions{display:flex;flex-wrap:wrap;gap:8px}.secondary-start{color:var(--accent);background:transparent}.night .hero .start{background:var(--accent);color:var(--paper)}.hero .scene-art{margin-top:24px}.story{padding-top:16px}.section-break{padding:18px 0 25px}
+.audio-player{position:fixed;z-index:20;bottom:0;left:0;right:0;background:var(--paper);border-top:1px solid var(--line);box-shadow:0 -5px 20px #0002;padding:10px max(15px,calc((100vw - 730px)/2)) calc(10px + env(safe-area-inset-bottom));font-size:.8rem}.audio-meta{display:flex;align-items:center;justify-content:space-between;gap:6px}.audio-label{font-weight:700}.audio-meta #audio-status{color:var(--soft);text-align:right;font-variant-numeric:tabular-nums}.audio-track{height:3px;background:var(--line);border-radius:2px;overflow:hidden;margin:8px 0}.audio-track span{display:block;background:var(--honey);height:100%;width:0}.audio-controls{display:flex;gap:5px;align-items:center}.audio-controls button,.audio-controls select{cursor:pointer;min-height:42px;min-width:42px;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:5px;padding:7px 8px}.audio-controls .audio-primary{background:var(--accent);border-color:var(--accent);color:var(--paper);font-weight:700;flex:1}.audio-options{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-top:8px}.audio-options label{display:flex;align-items:center;gap:5px}.audio-options select{max-width:215px}.audio-active{padding-bottom:130px}.sr-only{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(1px,1px,1px,1px);white-space:nowrap}
+@media(max-width:600px){.masthead small{display:none}.masthead{padding:10px 12px}.wordmark{font-size:12px;letter-spacing:.15em}.toolbar button,.reader-settings summary{font-size:.78rem;padding:8px 9px}.book-intro{grid-template-columns:minmax(100px,128px) minmax(0,1fr);gap:16px;margin-bottom:18px}.hero{padding:20px 17px 12px;text-align:left}.hero h1{font-size:clamp(2rem,7vw,3.6rem);letter-spacing:-.045em}.hero h2{font-size:clamp(1.15rem,4.8vw,1.75rem);margin-bottom:7px}.hero .byline{font-size:.63rem;margin-bottom:12px}.hero .eyebrow{font-size:.62rem;margin-bottom:7px;letter-spacing:.1em}.dek{font-size:.72rem;line-height:1.4;margin:7px 0}.intro-actions{gap:5px}.hero .start,.secondary-start{font-size:.75rem;padding:8px 9px}.hero .scene-art{margin-top:16px}.story{padding:10px 18px 60px}.story section p{margin-bottom:var(--paragraph)}.scene-art{margin:26px 0 22px}.section-break{padding:15px 0 20px}.chapter-end{margin-top:30px;padding:25px 15px}}
+@media(max-width:355px){.book-intro{grid-template-columns:92px minmax(0,1fr);gap:12px}.hero h1{font-size:1.95rem}.masthead{gap:4px}.toolbar{gap:3px}}
+@media print{.audio-player,.settings-panel,.secondary-start{display:none!important}.book-intro{grid-template-columns:125px 1fr}.story section p{color:black}}
+
+.recorded-label{font-size:.72rem;margin:6px 0;color:var(--soft)}#recorded-audio{width:100%;height:42px}.recorded-actions{display:flex;gap:8px;margin-top:6px}.recorded-actions button,#use-recorded{background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:4px;padding:6px 9px;cursor:pointer}.recorded-actions button:last-child{margin-left:auto}
+
+.contact-link{color:var(--accent);font-size:.85rem;font-weight:700;text-decoration:none;text-underline-offset:4px;white-space:nowrap}.contact-link:hover{text-decoration:underline}.masthead .contact-link{margin-right:5px}.footer-contact{display:inline-block;margin-top:10px}.chapter-end .contact-link{display:inline-block;margin-top:12px}.hero .contact-link{display:inline-flex;align-items:center;padding:5px 0;margin-right:12px}
+@media(max-width:600px){.masthead .contact-link{display:none}.hero .contact-link{font-size:.75rem}}
+</style></head><body><div class="reading-progress" aria-hidden="true"><span id="progress"></span></div>
+<header class="masthead"><a href="/" class="wordmark" aria-label="Back to Lindsay C. Wynn books">← BOOKS</a><small>Chapter 01 · A novel in progress</small>
+<div class="toolbar" aria-label="Reading preferences"><a class="contact-link" href="/contact/">Contact</a><button class="listen-trigger" id="listen" type="button" aria-label="Listen to the chapter"><span aria-hidden="true">▶</span> Listen</button>
+<details class="reader-settings" id="settings"><summary><span aria-hidden="true">Aa</span> Reading</summary><div class="settings-panel">
+<label for="font">Reading font</label><select id="font"><option value="sans">Clean sans serif · Arial</option><option value="wide">Wide &amp; clear · Verdana</option><option value="system">Device font</option><option value="serif">Classic book · Georgia</option></select>
+<label for="spacing">Line spacing</label><select id="spacing"><option value="compact">Compact</option><option value="balanced">Balanced</option><option value="relaxed">Relaxed</option></select>
+<div class="settings-row"><span>Text size</span><div><button id="less" aria-label="Decrease text size">A−</button><button id="more" aria-label="Increase text size">A+</button></div></div>
+<div class="settings-row"><span>Night mode</span><button id="night" aria-label="Toggle night reading" aria-pressed="false">Off</button></div>
+</div></details></div></header>
+<main id="top"><div class="hero"><div class="book-intro"><img class="book-cover" src="book-cover.webp" alt="Book cover for AWKWARD by Lindsay C. Wynn" width="800" height="1200"><div class="intro-text"><p class="eyebrow">A novel in progress</p><h1>AWKWARD</h1><p class="byline">Lindsay C. Wynn</p><h2>Chapter One: The Way Home</h2><p class="dek">Silver Harbour &nbsp;·&nbsp; Ironwood Bay &nbsp;·&nbsp; 20 min read</p><div class="intro-actions"><a href="#chapter" class="start">Begin reading</a><button id="listen-hero" class="secondary-start" type="button">▶ Listen to chapter</button><a href="/contact/" class="contact-link">Contact the author ↗</a></div></div></div><figure class="scene-art"><img src="lake-superior.webp" alt="Sunlit Lake Superior, shimmering Canadian Shield rock walls and an evergreen-lined highway" fetchpriority="high" width="1200" height="800"><figcaption>Northern Ontario · The road home</figcaption></figure></div><article class="story" id="chapter"><section id="scene-1" aria-label="The road home"><p>The first thing I noticed was that I couldn't breathe.</p>
+<p>Not properly.</p>
+<p>My chest tightened, my fingers curled around the steering wheel, and for one awful second I was somewhere other than the highway.</p>
+<p>Water.</p>
+<p>Cold water.</p>
+<p>Something pulling against me.</p>
+<p>I gasped.</p>
+<p>The road snapped back into focus. Trees. Pavement. The familiar grey rock face rising along the passenger side of the car.</p>
+<p>I blinked hard and looked at the road.</p>
+<p>“Okay. Okay.”</p>
+<p>My heart was beating much faster than it should have been.</p>
+<p>I took another breath, this one deliberately, and loosened my grip on the steering wheel.</p>
+<p>There was nothing in front of me except the highway, a stretch of beautiful Northern Ontario landscape and a rather unfortunate squirrel making a questionable decision near the shoulder.</p>
+<p>I watched it disappear into the trees.</p>
+<p>“Good choice.”</p>
+<p>The radio continued playing as though nothing had happened.</p>
+<p>Life Is a Highway.</p>
+<p>Of course it was.</p>
+<p>I glanced at the dashboard and let out a small, humourless laugh.</p>
+<p>“Well, that's not ironic at all.”</p>
+<p>I turned the volume up.</p>
+<p>If there was one thing I knew how to do, it was sing enthusiastically to a song I knew approximately eighty percent of the words to.</p>
+<p>I joined in, tapping the steering wheel and giving the performance considerably more attention than the audience deserved. A passing truck driver glanced over. I gave him a perfectly reasonable smile, as though I hadn't just been conducting a private concert.</p>
+<p>I was on my way home.</p>
+<p>Four hours from Ironwood Bay to Silver Harbour. Four hours of highway, winding roads, trees, rock walls and stretches of Lake Superior appearing between the landscape like little surprises.</p>
+<p>I'd made this drive enough times to know the bends, the potholes and the places where the road narrowed. I knew where the scenery opened up and where the water appeared between the trees.</p>
+<p>And I knew that if I didn't pay attention, I could spend an unreasonable amount of time looking at rocks.</p>
+<p>I liked rocks.</p>
+<p>There. I'd said it.</p>
+<p>Not in a particularly practical way. I couldn't explain why I found them so interesting, and I certainly couldn't justify the amount of time I could spend examining one.</p>
+<p>Some people collected shoes.</p>
+<p>Some people collected expensive handbags.</p>
+<p>I collected rocks.</p>
+<p>Well, interesting rocks. There was a difference.</p>
+<p>The sun caught the exposed rock face beside the highway, illuminating tiny flecks of mineral scattered throughout the stone. Some sections shimmered almost silver. Others held little pockets of colour that seemed to change depending on the angle of the light.</p>
+<p>I leaned forward slightly.</p>
+<p>Beautiful.</p>
+<p>The landscape had always done that to me. Pulled my attention away from whatever I was supposed to be doing and made me notice something that other people might drive past without a second thought.</p>
+<p>As a child, I could spend hours exploring the little streams that ran through the trees, turning over stones to see what was underneath and climbing anything that looked remotely climbable.</p>
+<p>A good rock wall was an invitation.</p>
+<p>A fallen tree was a bridge.</p>
+<p>A shallow stream was an entire afternoon's entertainment.</p>
+<p>I remembered wet shoes, scraped knees and pockets full of things I was absolutely certain needed to come home with me.</p>
+<p>My mother had never been particularly impressed with the contents of those pockets.</p>
+<p>I smiled.</p>
+<p>There was something comforting about the landscape. It had been there long before I arrived, and it would be there long after I left.</p>
+<p>The rocks didn't care what I had studied, how much money I had in my bank account or whether I had managed to make something of myself.</p>
+<p>They simply sat there.</p>
+<p>I liked that.</p>
+<p>The highway curved toward the water.</p>
+<p>Sunlight flashed across the shoreline, illuminating the wet rocks as the waves moved over them.</p>
+<p>My smile disappeared.</p>
+<p>For a fraction of a second, I could almost feel the water against my skin again.</p>
+<p>I sucked in a breath.</p>
+<p>My eyes returned to the road.</p>
+<p>“Right. We're changing that.”</p>
+<p>I reached for the radio and switched stations.</p>
+<p>The sudden silence felt a little too loud.</p>
+<p>I kept driving.</p>
+<p>Silver Harbour was getting closer.</p></section>
+<section id="scene-2" aria-label="Silver Harbour"><div class="section-break" aria-hidden="true">✦ &nbsp; ✦ &nbsp; ✦</div><p>The familiar landmarks began appearing as I approached town.</p>
+<p>The turnoffs. The shops. The buildings I remembered from high school. The places that seemed to have been there forever, even though I knew some had changed.</p>
+<p>The Ministikwa River moved through town as it always had, wide and steady beneath the bridges. People walked along the paths, children rode their bikes and someone sat near the water with their feet dangling over the edge.</p>
+<p>Summer had settled in properly.</p>
+<p>I slowed slightly as I crossed the bridge.</p>
+<p>I wondered how many afternoons I had spent wandering around those same places. How many times I had crossed that bridge without thinking about where I was going.</p>
+<p>Home.</p>
+<p>I wasn't sure why the word felt different now.</p>
+<p>I turned onto my parents' street and slowed as I approached the house.</p>
+<p>There were already several vehicles in the driveway.</p>
+<p>I recognized every one of them.</p>
+<p>Of course.</p>
+<p>Everyone was home.</p>
+<p>I parked, turned off the engine and sat for a moment.</p>
+<p>I had graduated.</p>
+<p>Twenty-three years old. Six years of college. Three programs. More assignments than I cared to remember. More coffee than any reasonable person should consume.</p>
+<p>And now I was finished.</p>
+<p>I had a plan.</p>
+<p>A good plan.</p>
+<p>A very good plan, actually.</p>
+<p>I checked my reflection in the rear-view mirror, smoothed my hair and reached for my bag.</p>
+<p>Then the front door opened.</p>
+<p>Mum.</p>
+<p>She had clearly been watching for me.</p>
+<p>“There she is!”</p>
+<p>I barely had time to get out of the car before she was making her way down the front steps.</p>
+<p>“Hi, Mum.”</p>
+<p>She wrapped her arms around me.</p>
+<p>It was a proper hug. The kind that involved both arms, a little squeeze and absolutely no intention of letting go until she was ready.</p>
+<p>“Oh, look at you.”</p>
+<p>“I'm still me.”</p>
+<p>“I know.”</p>
+<p>She stepped back, looked at my face, then pulled me in for another hug.</p>
+<p>I laughed.</p>
+<p>“Have you been standing at the window?”</p>
+<p>“No.”</p>
+<p>I raised an eyebrow.</p>
+<p>She smiled.</p>
+<p>“Your father is outside. He's been waiting for you.”</p>
+<p>“Is he cooking?”</p>
+<p>“Of course he's cooking.”</p>
+<p>I glanced toward the backyard.</p>
+<p>“Then I should probably go supervise.”</p>
+<p>Mum laughed and gave me one last squeeze before letting me go.</p>
+<p>I followed the smell of barbecue around the side of the house.</p>
+<p>Dad was standing beside the grill, tongs in one hand, looking entirely occupied with a row of burgers.</p>
+<p>He glanced over.</p>
+<p>“Well, look who finally decided to show up.”</p>
+<p>“I'm sorry. I had to make an entrance.”</p>
+<p>“Get over here. I need another set of eyes.”</p>
+<p>I dropped my bag near the patio door.</p>
+<p>“Are you sure you need eyes? Or are you looking for someone to tell you how good you are?”</p>
+<p>“Both, probably.”</p>
+<p>I walked over and stood beside him.</p>
+<p>The grill was already full. Plates were arranged on the outdoor table, buns were waiting under a tea towel and there were enough condiments to feed a small community.</p>
+<p>“That's a lot of burgers.”</p>
+<p>“Family's hungry.”</p>
+<p>“Or you've been practising.”</p>
+<p>He gave me a sideways look.</p>
+<p>“There's a difference between practising and perfecting.”</p>
+<p>I laughed.</p>
+<p>Dad had always been confident around a barbecue. He approached it with the seriousness of someone managing an important operation. There were rules. There was timing. There was a correct way to turn a burger, and apparently there were several ways to ruin one.</p>
+<p>He lifted the lid and checked the grill.</p>
+<p>“Don't touch those.”</p>
+<p>“I wasn't going to.”</p>
+<p>“You were looking at them.”</p>
+<p>“I'm allowed to look.”</p>
+<p>“Not too closely. You're distracting them.”</p>
+<p>I laughed again.</p>
+<p>He continued explaining the temperature, the timing and why anyone who pressed down on a burger had no business being near a barbecue.</p>
+<p>I listened, nodding seriously.</p>
+<p>“Very important information.”</p>
+<p>“It's an art.”</p>
+<p>“I've always said that.”</p>
+<p>He turned back to the grill, then glanced at me again.</p>
+<p>For a moment, he stopped talking.</p>
+<p>He put the tongs down.</p>
+<p>“Come here, kiddo.”</p>
+<p>I stepped forward, and he pulled me into a hug.</p>
+<p>It was one of those hugs that started out casually and became something else entirely. His arms tightened around me, and I could feel him smiling against my shoulder.</p>
+<p>“Congratulations.”</p>
+<p>“Thanks, Dad.”</p>
+<p>He held on a little longer.</p>
+<p>I smiled.</p>
+<p>“I missed you too.”</p>
+<p>He finally let go, picked up his tongs and cleared his throat.</p>
+<p>“Right. Don't let those burn.”</p>
+<p>I shook my head.</p>
+<p>Some things never changed.</p></section>
+<section id="scene-3" aria-label="Around the table"><div class="section-break" aria-hidden="true">✦ &nbsp; ✦ &nbsp; ✦</div><figure class="scene-art"><img src="family-lunch.webp" alt="A summer family lunch in the warm sunlight" loading="lazy" width="1200" height="800"><figcaption>Silver Harbour · The Lindsay family</figcaption></figure><p>By the time everyone gathered outside, the table was full and the conversations had already started competing with one another.</p>
+<p>My four older siblings had made the effort to be there. It wasn't unusual for us to get together for lunch when everyone's schedules allowed, but this one felt a little more special.</p>
+<p>Graduation was a good excuse.</p>
+<p>Dad's burgers were an even better one.</p>
+<p>There were five of us, and being the youngest meant I had spent much of my childhood trying to keep up with conversations that had started long before I was old enough to understand them.</p>
+<p>I had learned to listen quickly, interrupt strategically and occasionally pretend I knew what everyone was talking about.</p>
+<p>Some things I had become very good at.</p>
+<p>“Are we eating, or are we waiting for someone else to arrive?” one of my siblings asked, looking toward the grill.</p>
+<p>“There's always one person in this family who thinks they're in charge of the food,” another replied.</p>
+<p>Dad lifted his head.</p>
+<p>“I'm the person in charge of the food.”</p>
+<p>“Yes, we know.”</p>
+<p>“Then why are you questioning me?”</p>
+<p>“Because you're taking forever.”</p>
+<p>Dad pointed his tongs in their direction.</p>
+<p>“Good food takes time.”</p>
+<p>I leaned toward the table.</p>
+<p>“I'm beginning to think this is less about the burgers and more about his need for an audience.”</p>
+<p>Dad looked at me.</p>
+<p>“You're welcome to make your own.”</p>
+<p>“No, thank you. I support the artist.”</p>
+<p>That earned a laugh.</p>
+<p>Once the burgers were served, the conversation moved between work, family updates and the usual collection of stories that somehow became more entertaining every time they were retold.</p>
+<p>Dad insisted the secret to his burgers was the grill.</p>
+<p>One sibling suggested it was the seasoning.</p>
+<p>Another thought it was the fact that he cooked them with the confidence of a man who had never once considered the possibility of failure.</p>
+<p>I waited until everyone had settled before announcing my own theory.</p>
+<p>“It's love.”</p>
+<p>There was a pause.</p>
+<p>“Love?” someone repeated.</p>
+<p>“Obviously. That's the secret ingredient.”</p>
+<p>Dad pointed his fork at me.</p>
+<p>“Don't start giving away my secrets.”</p>
+<p>“I'm just saying. You can taste it.”</p>
+<p>“That's not what you're tasting.”</p>
+<p>“It's definitely love.”</p>
+<p>“It's probably butter,” someone said.</p>
+<p>I shook my head.</p>
+<p>“That's what love tastes like.”</p>
+<p>The table erupted in laughter.</p>
+<p>I loved this.</p>
+<p>The noise. The interruptions. The familiar teasing. The way one person could start a story and another could finish it before the first had reached the halfway point.</p>
+<p>My family knew each other's habits. They knew who would argue, who would change the subject, who would tell a story that had absolutely nothing to do with the conversation and who would insist on having the last word.</p>
+<p>I knew them, too.</p>
+<p>I knew when Dad was pretending not to be emotional. I knew Mum would notice if someone hadn't eaten enough. I knew which sibling would ask the practical questions and which would make a joke before anyone else had a chance.</p>
+<p>I had grown up among these people.</p>
+<p>I loved them.</p>
+<p>And I wanted them to be proud of me.</p>
+<p>“So,” Dad said eventually, leaning back in his chair. “Tell us about graduation.”</p>
+<p>There it was.</p>
+<p>I had been waiting for someone to ask.</p>
+<p>Not that I had prepared a speech.</p>
+<p>Well, not an official one.</p>
+<p>I had simply thought about what I might say, which was different.</p>
+<p>“It was really good,” I began. “Honestly, I still can't believe I'm finished. Six years of college, and now I'm actually going to be working in the field.”</p>
+<p>Mum smiled.</p>
+<p>“Are you excited?”</p>
+<p>“Very. I mean, I've always known I wanted to work with children. I think ECE has really helped me figure out the direction I want to take.”</p>
+<p>I explained the program, the placements and the things I had learned. I talked about how much I enjoyed understanding how children communicated, how they learned and how much could be missed when adults made assumptions too quickly.</p>
+<p>I had ideas.</p>
+<p>Lots of them.</p>
+<p>I wanted to work somewhere that valued relationships and gave children room to grow. I wanted to be the kind of educator who noticed the child sitting quietly at the edge of the room, the one who didn't always know how to ask for help or explain what was wrong.</p>
+<p>I wanted to make a difference.</p>
+<p>And I wanted my family to know that I was serious about it.</p>
+<p>I wasn't just finished school. I was starting something.</p>
+<p>I sat a little straighter as I spoke.</p>
+<p>“I think there's a lot of opportunity in Ironwood Bay, too. It's a bigger area, and there are more places to work. I'd like to get some experience and see where I can take it.”</p>
+<p>“That sounds promising,” Mum said.</p>
+<p>“It is. I'm really excited.”</p>
+<p>One of my siblings asked about the kind of work I wanted to do.</p>
+<p>I explained that I was interested in early learning, but also in supporting children who needed something a little different. I talked about how every child had their own way of understanding the world and how important it was to pay attention rather than assume.</p>
+<p>I could feel myself getting animated.</p>
+<p>I was probably talking too quickly.</p>
+<p>I knew that.</p>
+<p>But I was excited.</p>
+<p>And when I was excited, the words tended to arrive faster than I could organize them.</p>
+<p>I caught one sibling smiling at me.</p>
+<p>“What?”</p>
+<p>“Nothing. Keep going.”</p>
+<p>I narrowed my eyes.</p>
+<p>“I'm being serious.”</p>
+<p>“I know.”</p>
+<p>I continued.</p>
+<p>There were things I hadn't figured out yet. I didn't know exactly where I would work or how quickly I would find a position. I didn't know whether I would stay in Ironwood Bay permanently.</p>
+<p>But I had a plan.</p>
+<p>And I was very comfortable explaining the parts of it that I knew.</p>
+<p>I didn't mention the uncertainty.</p>
+<p>Those thoughts didn't belong at the lunch table.</p>
+<p>Or at least, I didn't think they did.</p>
+<p>One of my siblings leaned forward.</p>
+<p>“So, are you staying in Ironwood Bay, or are you coming home?”</p>
+<p>There it was.</p>
+<p>Straight to it.</p>
+<p>I laughed.</p>
+<p>“Well, I don't think Ironwood Bay is going to fall apart if I leave, but I suppose I should give it a chance.”</p>
+<p>A few people laughed.</p>
+<p>“Seriously. Are you staying?”</p>
+<p>I picked up my drink.</p>
+<p>“I'm planning on staying in Ironwood Bay for now. There's more opportunity there, especially with work. I think it's a good place to get started.”</p>
+<p>I heard myself say it with the confidence of someone who had already signed a lease for the next ten years.</p>
+<p>I hadn't.</p>
+<p>I didn't even know what I wanted to be doing in five years.</p>
+<p>But the answer sounded right. It was sensible. It was positive. It was something I could stand behind.</p>
+<p>And I didn't think I should have to explain it anyway.</p>
+<p>The sibling who had asked the question nodded and moved on.</p>
+<p>No argument. No criticism. No dramatic reaction.</p>
+<p>Just another family question.</p>
+<p>I reached for my drink.</p>
+<p>I was fine.</p>
+<p>Of course I was fine.</p>
+<p>The conversation shifted, and I found myself telling a story about something that had happened during college.</p>
+<p>It was a good story.</p>
+<p>A very good story.</p>
+<p>There were a few details I had added to make the timing work, and one small part that was perhaps more dramatic than necessary. But the general idea was true.</p>
+<p>I had a way of telling stories that made ordinary things sound like adventures.</p>
+<p>Sometimes they were adventures.</p>
+<p>Sometimes they were just ordinary things that had happened to me.</p>
+<p>I liked making people laugh. I liked watching their expressions change when I got to the best part. I liked the little pauses, the raised eyebrows and the moment someone interrupted to ask what happened next.</p>
+<p>One sibling challenged a detail.</p>
+<p>“That doesn't sound right.”</p>
+<p>“It happened.”</p>
+<p>“Really?”</p>
+<p>“Yes, really.”</p>
+<p>I looked around the table.</p>
+<p>“Why does everyone always assume the unbelievable parts aren't true?”</p>
+<p>Dad laughed.</p>
+<p>“Because sometimes they're not.”</p>
+<p>I pointed at him.</p>
+<p>“That's not the point.”</p>
+<p>“What is the point?”</p>
+<p>“The point is that you should trust the storyteller.”</p>
+<p>“That's a dangerous policy,” someone said.</p>
+<p>I shook my head, laughing.</p>
+<p>My family knew me well enough to recognize when a story was becoming particularly elaborate.</p>
+<p>They rarely stopped me.</p>
+<p>I wasn't sure whether they believed every word, but they listened, and I enjoyed that.</p>
+<p>I was happy.</p>
+<p>I really was.</p>
+<p>There was nothing wrong with the afternoon. Everyone was there. The food was good, the conversations were familiar and I had plenty to talk about.</p>
+<p>I was proud of graduating.</p>
+<p>I was proud of the work I had put into getting there.</p>
+<p>And yet, every so often, I found myself checking how my stories were landing. Making sure I hadn't said something that sounded foolish. Making sure everyone knew I had a plan.</p>
+<p>I wanted them to see that I was doing well.</p>
+<p>Not just that I had graduated.</p>
+<p>That I was capable of making a life for myself.</p>
+<p>That I could manage.</p>
+<p>That I was becoming someone.</p>
+<p>I didn't know when I had started feeling that way. It seemed to have been there for as long as I could remember.</p>
+<p>But there was no reason to think about that today.</p>
+<p>Today was a celebration.</p>
+<p>And I was very good at celebrating.</p></section>
+<section id="scene-4" aria-label="The afternoon"><div class="section-break" aria-hidden="true">✦ &nbsp; ✦ &nbsp; ✦</div><p>The afternoon passed faster than I expected.</p>
+<p>Eventually, plates were cleared, the last of the burgers disappeared and people began drifting inside or heading off to their own plans.</p>
+<p>Dad was still talking about the grill.</p>
+<p>I was beginning to suspect he might have been born holding a pair of barbecue tongs.</p>
+<p>Mum was gathering dishes and reminding everyone to take their things with them. Someone had left a drink on the patio table. Another person had forgotten something inside.</p>
+<p>The usual.</p>
+<p>I helped carry a few things into the kitchen.</p>
+<p>Mum looked at me as I passed.</p>
+<p>“Did you get enough to eat?”</p>
+<p>“Yes.”</p>
+<p>“Are you sure?”</p>
+<p>“Yes, Mum.”</p>
+<p>She gave me the look.</p>
+<p>“I ate.”</p>
+<p>“Good.”</p>
+<p>I smiled.</p>
+<p>She reached out and briefly touched my arm.</p>
+<p>It was a small gesture, but I noticed it.</p>
+<p>“I'm glad you came home.”</p>
+<p>“Me too.”</p>
+<p>I hugged her again before heading outside.</p>
+<p>Dad came out to see me off.</p>
+<p>“Drive safe.”</p>
+<p>“I always do.”</p>
+<p>He gave me a look.</p>
+<p>“Henley.”</p>
+<p>“What?”</p>
+<p>“Drive safe.”</p>
+<p>“Okay, okay.”</p>
+<p>He smiled and stepped back.</p>
+<p>I climbed into the car, waved through the window and pulled away.</p>
+<p>As I turned onto the main road, I looked in the rear-view mirror.</p>
+<p>The house was still there. The familiar driveway, the front steps and the people I had grown up with.</p>
+<p>I felt a little tug in my chest.</p>
+<p>I wasn't sure what it meant.</p>
+<p>I turned toward the highway.</p></section>
+<section id="scene-5" aria-label="The drive back"><div class="section-break" aria-hidden="true">✦ &nbsp; ✦ &nbsp; ✦</div><p>The drive back to Ironwood Bay was quieter.</p>
+<p>The sun had started to lower, and the landscape had changed colour. The greens looked darker now, and the water reflected the late afternoon light in long, bright stretches.</p>
+<p>I turned on the radio, but I wasn't really listening.</p>
+<p>My mind had returned to lunch.</p>
+<p>Specifically, one question.</p>
+<p>“So, are you staying in Ironwood Bay, or are you coming home?”</p>
+<p>I could hear it again.</p>
+<p>I could also hear my answer.</p>
+<p>I'm planning on staying in Ironwood Bay for now. There's more opportunity there, especially with work. I think it's a good place to get started.</p>
+<p>I made a face.</p>
+<p>Why had I said it like that?</p>
+<p>It wasn't a bad answer. It was a perfectly reasonable answer.</p>
+<p>But it wasn't quite the answer I had meant to give.</p>
+<p>I wasn't sure yet.</p>
+<p>That was what I should have said.</p>
+<p>I wasn't sure yet.</p>
+<p>Simple.</p>
+<p>Honest.</p>
+<p>Entirely acceptable.</p>
+<p>I tightened my grip on the steering wheel.</p>
+<p>Why hadn't I just said that?</p>
+<p>It wasn't as though anyone had asked me to submit a five-year career plan. It was a question. A normal family question. People asked those things.</p>
+<p>And it was my life.</p>
+<p>I was allowed to figure it out.</p>
+<p>I let out a breath.</p>
+<p>Still, I couldn't stop thinking about it.</p>
+<p>Maybe I should have explained that I loved Ironwood Bay, but that didn't mean I didn't love home. Maybe I should have said I wanted to get some experience before making any big decisions. Maybe I should have mentioned that I hadn't really thought about where I wanted to settle permanently.</p>
+<p>Actually, that would have been a much better answer.</p>
+<p>Why hadn't I said that?</p>
+<p>I shook my head.</p>
+<p>“Honestly, Henley.”</p>
+<p>I laughed at myself.</p>
+<p>There I was, driving down the highway, having a full conversation with a person who wasn't even in the car.</p>
+<p>And I was losing.</p>
+<p>I imagined the conversation again.</p>
+<p>“So, are you staying in Ironwood Bay, or are you coming home?”</p>
+<p>“I'm not sure yet.”</p>
+<p>There.</p>
+<p>Perfect.</p>
+<p>I smiled.</p>
+<p>That was what I should have said.</p>
+<p>I could almost hear myself delivering it with the perfect casual tone. Not defensive. Not uncertain. Just honest.</p>
+<p>Unfortunately, the opportunity to say it had passed several hours earlier.</p>
+<p>I glanced at the clock.</p>
+<p>It was getting late enough that I should probably stop having imaginary arguments with my family and concentrate on getting home.</p>
+<p>I turned the radio up.</p></section>
+<section id="scene-6" aria-label="The quiet apartment"><div class="section-break" aria-hidden="true">✦ &nbsp; ✦ &nbsp; ✦</div><figure class="scene-art"><img src="quiet-apartment.webp" alt="An amber bedside lamp illuminates a quiet apartment at dusk" loading="lazy" width="1200" height="800"><figcaption>Ironwood Bay · The end of the day</figcaption></figure><p>My apartment was quiet when I arrived.</p>
+<p>The familiar space greeted me with the same little collection of things I had left behind. A few dishes in the sink, a book on the table and a sweater draped over the back of a chair.</p>
+<p>I put my keys down and kicked off my shoes.</p>
+<p>Home.</p>
+<p>My own place.</p>
+<p>I stood in the middle of the room for a moment, looking around.</p>
+<p>I had worked hard to get here. I had spent years studying, working part-time, saving what I could and trying to make the most of every opportunity.</p>
+<p>I liked having my own space.</p>
+<p>I liked deciding when to eat, when to clean and whether I wanted to spend an entire evening doing absolutely nothing.</p>
+<p>I liked being independent.</p>
+<p>I also liked knowing my family was only a drive away.</p>
+<p>I wasn't sure why those two things sometimes felt as though they were competing.</p>
+<p>I changed into comfortable clothes, washed my face and tidied a few things around the apartment. I made myself something simple to eat and carried it to the table.</p>
+<p>I thought about calling home to say I had made it back safely.</p>
+<p>I would do that in a minute.</p>
+<p>First, I wanted to sit down.</p>
+<p>I ate, washed my plate and put it away. I checked the time, then decided I should probably get ready for bed.</p>
+<p>There was something satisfying about the ordinary rhythm of an evening. The small tasks. The familiar routine. The feeling that, for a few hours, nothing needed to be accomplished.</p>
+<p>I brushed my teeth, washed my face and changed into my pyjamas.</p>
+<p>Then I checked my phone.</p>
+<p>No urgent messages.</p>
+<p>I called Mum.</p>
+<p>“Hi, it's me. Just letting you know I made it home.”</p>
+<p>“Good. How was the drive?”</p>
+<p>“Good. A little quiet.”</p>
+<p>“Did you have the radio on?”</p>
+<p>“Of course.”</p>
+<p>We talked briefly about the afternoon, the food and who had left what behind. Mum reminded me to call during the week.</p>
+<p>I said I would.</p>
+<p>Then we said goodnight.</p>
+<p>I put the phone down and looked around the apartment again.</p>
+<p>Everything was where I had left it.</p>
+<p>I climbed into bed, pulled the covers up and settled against the pillow.</p>
+<p>The day had been good.</p>
+<p>Really good.</p>
+<p>I thought about Dad at the barbecue, the way he had stopped what he was doing to hug me. Mum waiting at the door. Everyone gathered around the table. The laughter.</p>
+<p>I smiled.</p>
+<p>Then, inevitably, my mind returned to the question.</p>
+<p>Are you staying in Ironwood Bay, or are you coming home?</p>
+<p>I closed my eyes.</p>
+<p>I'm not sure yet.</p>
+<p>There. That was the answer.</p>
+<p>I could have said that.</p>
+<p>I should have said that.</p>
+<p>I opened my eyes again and stared at the ceiling.</p>
+<p>Why did I always feel like I needed to have an answer ready?</p>
+<p>It wasn't a job interview. Nobody was handing out marks. I wasn't being assessed on how successfully I could explain my life over a plate of Dad's burgers.</p>
+<p>I gave a small laugh.</p>
+<p>And yet, somehow, I had managed to turn a simple question into an evening's worth of homework.</p>
+<p>I rolled onto my side and pulled the blanket closer.</p>
+<p>Maybe I didn't know where I wanted to be in five years.</p>
+<p>Maybe I didn't need to know.</p>
+<p>I was twenty-three. I had graduated. I had a job lined up for the summer, a place of my own and a future that, at least from the outside, looked pretty promising.</p>
+<p>That should have been enough.</p>
+<p>I wanted it to be enough.</p>
+<p>I thought about Silver Harbour. The river, the bridges, the rocks along the shoreline and the familiar sounds of my parents' house.</p>
+<p>Then I thought about Ironwood Bay. My apartment, the friends I had made, the work I wanted to do and the life I was beginning to build.</p>
+<p>I loved both places.</p>
+<p>I loved the people in them.</p>
+<p>I didn't know how to explain that without making it sound like I was choosing one over the other.</p>
+<p>I had spent the afternoon making sure everyone knew I was doing well. I had talked about my plans, my ambitions and all the things I hoped to accomplish.</p>
+<p>And I meant every word.</p>
+<p>But the truth was, I was still figuring it out.</p>
+<p>I wished I had been able to say that.</p>
+<p>Instead, I had given everyone the polished version.</p>
+<p>I let out a quiet breath and smiled at the ceiling.</p>
+<p>Next time, I would just tell the truth.</p>
+<p>I'm not sure yet.</p>
+<p>Simple.</p>
+<p>Honest.</p>
+<p>No explanation required.</p>
+<p>I almost laughed again.</p>
+<p>Then the smile faded.</p>
+<p>I wasn't sure why the question had stayed with me. It wasn't that I didn't want to go home. I did. I loved being there. I loved my family.</p>
+<p>I just didn't know if going home was what I wanted for my future.</p>
+<p>And I didn't know how to say that without feeling as though I was letting someone down.</p>
+<p>A tear slipped from the corner of my eye and disappeared into the pillow.</p>
+<p>I wiped it away with the back of my hand.</p>
+<p>Tomorrow, I would get up, make breakfast, get on with my plans and continue building the life I had worked so hard to start.</p>
+<p>I would figure things out.</p>
+<p>I always did.</p>
+<p>For tonight, though, I let the question sit unanswered.</p>
+<p>And eventually, I fell asleep.</p></section><div class="chapter-end"><span>End of Chapter One</span><p>The Way Home</p><a href="#top">Back to the beginning</a><br><a class="contact-link" href="/contact/">Contact the author</a></div></article></main><footer>AWKWARD · Lindsay C. Wynn · Work in progress<br><a class="contact-link footer-contact" href="/">All books</a> &nbsp;·&nbsp; <a class="contact-link footer-contact" href="/contact/">Contact Lindsay C. Wynn</a></footer><aside class="audio-player" id="audio-player" aria-label="Read-aloud controls" hidden>
+<div class="audio-meta"><span class="audio-label">Chapter One · Read aloud</span><span id="audio-status" role="status" aria-live="polite">Ready</span></div>
+<div class="audio-track" aria-hidden="true"><span id="audio-progress"></span></div>
+<div class="audio-controls"><button id="audio-back" type="button" aria-label="Previous paragraph">↶ Back</button><button id="audio-toggle" type="button" class="audio-primary">Pause</button><button id="audio-stop" type="button">Stop</button><select id="audio-rate" aria-label="Narration speed"><option value="0.8">0.8×</option><option value="1" selected>1×</option><option value="1.2">1.2×</option><option value="1.4">1.4×</option></select><button id="audio-options-toggle" type="button" aria-expanded="false" aria-controls="audio-options" aria-label="Narration options">⚙</button></div>
+<div id="recorded-player" hidden><p class="recorded-label">Basic recorded narration · use your device voice for a more natural sound</p><audio id="recorded-audio" controls preload="none" src="chapter-narration.mp3"></audio><div class="recorded-actions"><button id="try-device-voice" type="button">Use device voice</button><button id="recorded-close" type="button">Close</button></div></div><div class="audio-options" id="audio-options" hidden><label>Voice <select id="audio-voice"><option value="">Device default</option></select></label><label class="follow-option"><input id="audio-follow" type="checkbox" checked> Follow along</label><button id="use-recorded" type="button">Use recorded narration instead</button></div>
+</aside><p class="sr-only" id="speech-notice" role="status" aria-live="polite"></p><script src="reader.js"></script></body></html>
