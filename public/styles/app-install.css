@@ -1,0 +1,22 @@
+/* Optional home-screen app invitation; stays out of the standalone reading app. */
+.app-invitation {background:#edf1e9;border-bottom:1px solid var(--line);padding-block:15px}
+.app-install {background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-card);overflow:hidden}
+.app-install summary {display:flex;align-items:center;gap:14px;padding:12px 15px;cursor:pointer;list-style:none;min-height:88px}
+.app-install summary::-webkit-details-marker {display:none}
+.app-install summary img {width:64px;height:64px;flex:0 0 64px;border-radius:14px;box-shadow:0 3px 7px #153b3d20;object-fit:cover}
+.app-copy {display:flex;flex-direction:column;min-width:0;flex:1;line-height:1.25;gap:3px}
+.app-kicker {font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--soft);font-weight:700}
+.app-title {font-family:var(--font-display);color:var(--deep);font-size:clamp(1.25rem,3vw,1.7rem)}
+.app-subtitle {font-size:.88rem;color:var(--soft)}
+.app-open {font-size:1.4rem;color:var(--deep);font-weight:700;flex:none;transition:transform .2s}
+.app-install[open] .app-open {transform:rotate(45deg)}
+.app-instructions {border-top:1px solid var(--line);padding:16px 18px 18px;max-width:760px;font-size:.97rem}
+.app-instructions p {margin:0 0 12px;color:var(--soft)}
+.app-instructions h3 {font-size:1.3rem;color:var(--deep)}
+.app-instructions ol {padding-left:24px;margin:12px 0 16px}
+.app-instructions li {margin:6px 0}
+.app-instructions a {color:var(--accent);font-weight:700}
+.app-note {font-size:.88rem}
+@media(display-mode:standalone){.app-invitation{display:none}}
+@media(max-width:350px){.app-install summary{gap:10px;padding:10px}.app-install summary img{width:52px;height:52px;flex-basis:52px}.app-subtitle{font-size:.82rem}}
+@media(prefers-reduced-motion:reduce){.app-open{transition:none}}
