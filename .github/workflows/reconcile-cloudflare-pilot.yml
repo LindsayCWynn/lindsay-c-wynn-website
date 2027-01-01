@@ -1,0 +1,55 @@
+name: Reconcile approved Cloudflare pilot
+on:
+  push:
+    branches: [cloudflare-release]
+    paths: [cloudflare-pilot-manifest.json]
+permissions:
+  contents: write
+jobs:
+  reconcile:
+    if: github.repository == 'LindsayCWynn/lindsay-c-wynn-website' && github.ref == 'refs/heads/cloudflare-release'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: cloudflare-release
+      - name: Verify and stage approved public files
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import concurrent.futures, hashlib, json, pathlib, shutil, subprocess, tempfile, urllib.parse
+          manifest = json.loads(pathlib.Path('cloudflare-pilot-manifest.json').read_text())
+          assert manifest['deployment'] == '7c3dae05-6846-4d3d-83dd-5108850157bf'
+          files = manifest['files']
+          assert len(files) == 214
+          dest = pathlib.Path(tempfile.mkdtemp())
+          base = 'https://7c3dae05.lindsay-c-wynn-pilot.pages.dev/'
+          def get(item):
+              name, expected = item
+              rel = pathlib.PurePosixPath(name)
+              assert not rel.is_absolute() and all(x not in ('..', '.', '') and not x.startswith('.') for x in rel.parts)
+              assert rel.suffix in ('.html','.css','.js','.webp','.png','.jpg','.jpeg','.svg','.ico','.mp3') or name == '_headers'
+              path = dest.joinpath(*rel.parts)
+              path.parent.mkdir(parents=True, exist_ok=True)
+              if name == '_headers':
+                  path.write_text(manifest['headers'])
+              else:
+                  url = base + urllib.parse.quote(name, safe='/')
+                  subprocess.run(['curl','--fail','--silent','--show-error','--location','--max-time','120','--retry','1','--output',str(path),url],check=True)
+              actual = hashlib.sha256(path.read_bytes()).hexdigest()
+              assert actual == expected['sha256'] and path.stat().st_size == expected['bytes'], name
+              assert path.stat().st_size <= 25 * 1024 * 1024
+          with concurrent.futures.ThreadPoolExecutor(max_workers=4) as ex:
+              list(ex.map(get,files.items()))
+          public = pathlib.Path('public')
+          if public.exists(): shutil.rmtree(public)
+          shutil.copytree(dest, public)
+          print('Verified all 214 approved files against pinned release checksums.')
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add --all -- public
+          git diff --cached --quiet || git commit -m 'Reconcile approved nine-chapter public release [skip ci] [skip netlify]'
+          git push origin HEAD:refs/heads/cloudflare-release
