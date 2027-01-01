@@ -1,0 +1,862 @@
+{
+  "deployment": "7c3dae05-6846-4d3d-83dd-5108850157bf",
+  "headers": "/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: DENY\n  Permissions-Policy: camera=(), microphone=(), geolocation=()\n  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-FHeGrpzGn6v7GYJDemaZHL7XfwGxJQpJwCbO+XPNgp0=' 'sha256-gNa96q3yHff0H69f2X+1aJjezBz1lDHDtUK4bdD/Eb8='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'\n",
+  "files": {
+    "404.html": {
+      "bytes": 448,
+      "sha256": "b827d7a90987b078a587a8719822b00c3a752f883aaffdeb92df27efea3237d2"
+    },
+    "_headers": {
+      "bytes": 539,
+      "sha256": "17b4dcece25b47d8158d9b6dd51150f16c24238d365bbfbfa4e4278af0d302af"
+    },
+    "books/awkward/book-cover-360w.webp": {
+      "bytes": 67934,
+      "sha256": "b205e7e5105d8bf63375b0217d2a45dcec85623f5b8c4d8fc20e83bf98998cdd"
+    },
+    "books/awkward/book-cover-560w.webp": {
+      "bytes": 148570,
+      "sha256": "620c97403b981bcb0b884f9d57876a3bb7bc6d17947f6a45566bd93918a77415"
+    },
+    "books/awkward/book-cover.webp": {
+      "bytes": 308836,
+      "sha256": "5441b0443c7e45f9fcea274046ae6e05cb6a286b7be069b09386ab2ade1b4e81"
+    },
+    "books/awkward/chapter-2/bulletin-640w.webp": {
+      "bytes": 50506,
+      "sha256": "2a2e7a03316cfaaf47beeb7253d3e6a92ff4aed24e579c9f461bf4dde65391f8"
+    },
+    "books/awkward/chapter-2/bulletin-960w.webp": {
+      "bytes": 97734,
+      "sha256": "53b431e19a8d3feb80f64b77072e58d5a204d07e7e7713c7a573ff64c577cd43"
+    },
+    "books/awkward/chapter-2/bulletin.webp": {
+      "bytes": 170148,
+      "sha256": "e43c53906b0e2cc2f394b059e192c381e2919cd0d190e130e5d874e6f59385fc"
+    },
+    "books/awkward/chapter-2/cafe-640w.webp": {
+      "bytes": 48528,
+      "sha256": "e7f5bcb6aac20d9f33cf7a66e6ba753bbd95b603b51358fca52c3bf10d4bd4cc"
+    },
+    "books/awkward/chapter-2/cafe-960w.webp": {
+      "bytes": 87344,
+      "sha256": "5814d6b81704ad57e864dc8b80e75c2f05132d2a7c16ee69805e239658550f0d"
+    },
+    "books/awkward/chapter-2/cafe.webp": {
+      "bytes": 148688,
+      "sha256": "df522c4bc991581cb6417a8f24862e1ff425e988b130ed9a5106b1025e5e2e13"
+    },
+    "books/awkward/chapter-2/chapter-narration.mp3": {
+      "bytes": 18491315,
+      "sha256": "c6d4db379d80449bfaa643e25dc5e8bf326aaf98b78280f29e9899369edb1e92"
+    },
+    "books/awkward/chapter-2/floor-640w.webp": {
+      "bytes": 33210,
+      "sha256": "5776a705b3cf68b3eaad6b03a6c7c55a27e701f041fac9d0b3181f8fafde7a63"
+    },
+    "books/awkward/chapter-2/floor-960w.webp": {
+      "bytes": 58252,
+      "sha256": "2ea799d95e6d367d609932405160c720183c97f05352985caa69158e17a19e60"
+    },
+    "books/awkward/chapter-2/floor.webp": {
+      "bytes": 107214,
+      "sha256": "971da9e5e2d7c6d45dab5d21ddaec7cc3e63620d59e040768b633cb3aae5b2e7"
+    },
+    "books/awkward/chapter-2/index.html": {
+      "bytes": 68696,
+      "sha256": "011ac38f4bed0e2346324986d8a3e6cb551323db16e27b595a9d74df09fd5f0d"
+    },
+    "books/awkward/chapter-2/kitchen-640w.webp": {
+      "bytes": 49086,
+      "sha256": "bfd19e362f701f3f2b9a0d143c9accf287ac64608259c08a489e6e8c8f81d044"
+    },
+    "books/awkward/chapter-2/kitchen-960w.webp": {
+      "bytes": 90652,
+      "sha256": "310a9894b83c0516c0d5dee6cd5d8aa945189e404a7b8afa7f29ad95ad38bdea"
+    },
+    "books/awkward/chapter-2/kitchen.webp": {
+      "bytes": 161060,
+      "sha256": "7492d3bdff60a42b88f9ac716ddaefbcd0ec5cbd55c907efc260e18ba940def9"
+    },
+    "books/awkward/chapter-2/paint-640w.webp": {
+      "bytes": 27858,
+      "sha256": "7720fb5b6b49eeb27fb0c63e0facb73a5ddfbbef679f2778a23f7d9c48523b64"
+    },
+    "books/awkward/chapter-2/paint-960w.webp": {
+      "bytes": 50728,
+      "sha256": "a0cd809f4e776978197de6259c4307932cbba89b8cd146c713ee84279649690f"
+    },
+    "books/awkward/chapter-2/paint.webp": {
+      "bytes": 98948,
+      "sha256": "4b8fabc423c318966f24d6dfad37dba89d9403e172d8c1e0ef21bb5a04837900"
+    },
+    "books/awkward/chapter-2/player-640w.webp": {
+      "bytes": 36276,
+      "sha256": "b34100339a619b7082b3d5f9b4b20c342ccc091fd9bf6f10f3e349a266ac48e3"
+    },
+    "books/awkward/chapter-2/player-960w.webp": {
+      "bytes": 71778,
+      "sha256": "9893225c2e8b16e21b19115fc5e1efa359d0f80150ce019abaa730ada39f2e70"
+    },
+    "books/awkward/chapter-2/player.webp": {
+      "bytes": 137688,
+      "sha256": "50a08e2380bcf054c3ee67de72176e784c30d4f5561281df26ec7f3cfb25d8f3"
+    },
+    "books/awkward/chapter-3/bar-640w.webp": {
+      "bytes": 36818,
+      "sha256": "fee097ff3e362c7449c5cb122a67ca0af193db1dd674ba4585da9556e515938d"
+    },
+    "books/awkward/chapter-3/bar-960w.webp": {
+      "bytes": 64848,
+      "sha256": "162f34afebe01ae9d877fb105df10dea344d8eefba1a8c19b8462db1272645ce"
+    },
+    "books/awkward/chapter-3/bar.webp": {
+      "bytes": 115892,
+      "sha256": "695c9b6a34391e489b92579b052b10f17f7ef01eb940a525cbfb8dfbbf936d03"
+    },
+    "books/awkward/chapter-3/cafe-640w.webp": {
+      "bytes": 49660,
+      "sha256": "f35b957932554feefa1f0595d23d4f8918e836e49ce4c19ee2022f0dfca48825"
+    },
+    "books/awkward/chapter-3/cafe-960w.webp": {
+      "bytes": 90772,
+      "sha256": "8a7be51011889648161f60d9bf0d63f14cb8d6aa328f7eb856fcc297e90fe3d8"
+    },
+    "books/awkward/chapter-3/cafe.webp": {
+      "bytes": 161052,
+      "sha256": "71db99d44d0fb56a68886017b9e9926043ef061b7074417d61f593e571045421"
+    },
+    "books/awkward/chapter-3/chapter-narration.mp3": {
+      "bytes": 20426831,
+      "sha256": "69dae5627b5e8ad8d518717d3df964574642e39b3c339c9eee22933ebd46d616"
+    },
+    "books/awkward/chapter-3/dance-640w.webp": {
+      "bytes": 46702,
+      "sha256": "b52116bc747120429887db4b13edad5357a4290a6ebe9d014532a832ce53fba0"
+    },
+    "books/awkward/chapter-3/dance-960w.webp": {
+      "bytes": 83206,
+      "sha256": "5fc688f347631a0610d24b02ab6b0ffbaa78ef0dd37e33827e4a9dd4755bf907"
+    },
+    "books/awkward/chapter-3/dance.webp": {
+      "bytes": 145762,
+      "sha256": "fdcdf780c2f7c2d385d3395ec1847294a1a9f37d0edf9e1a1b775f841f12fdc3"
+    },
+    "books/awkward/chapter-3/harbour-640w.webp": {
+      "bytes": 38052,
+      "sha256": "d77c1d097b4cb62c8d9703c9d713a689aeef2845656a9dda2be77a8b5e2affb1"
+    },
+    "books/awkward/chapter-3/harbour-960w.webp": {
+      "bytes": 74580,
+      "sha256": "d8d21c9fc208baf9691faa8b5d8b6ccd383957cb651ae195d867daa17c31c122"
+    },
+    "books/awkward/chapter-3/harbour.webp": {
+      "bytes": 142186,
+      "sha256": "8cca67c336fec38131ac2ca21391790666020f2ecda6e4139d4cf380ba41697e"
+    },
+    "books/awkward/chapter-3/index.html": {
+      "bytes": 75812,
+      "sha256": "861457cb14ddf466ddc85b97a761dd5b1440f71e888adc6486e30d85b03cd908"
+    },
+    "books/awkward/chapter-3/journal-640w.webp": {
+      "bytes": 30524,
+      "sha256": "ec58672ddb9ce3173c17ff49106016c1d48cb0ed315f3f6acd5eb6f4f8684086"
+    },
+    "books/awkward/chapter-3/journal-960w.webp": {
+      "bytes": 54794,
+      "sha256": "2d5b7433ee8daf445cc13bb0d2458b1a0153818f41669fa8241f9e31b21ab09b"
+    },
+    "books/awkward/chapter-3/journal.webp": {
+      "bytes": 97842,
+      "sha256": "8e933e554d8f03fb38096cbcb91a7e82a13cbd776c63e5ea078ad266c83a2352"
+    },
+    "books/awkward/chapter-3/karaoke-640w.webp": {
+      "bytes": 38262,
+      "sha256": "64b95672767160f680637476674b4411d08d5bf4758040df5adb953bd7ee4df7"
+    },
+    "books/awkward/chapter-3/karaoke-960w.webp": {
+      "bytes": 67014,
+      "sha256": "76b4439afcd406253b9f0b52ff336d1002dddafb3dd98459cb7428494bc040c6"
+    },
+    "books/awkward/chapter-3/karaoke.webp": {
+      "bytes": 120094,
+      "sha256": "00425e1d84044d6ca4cd9e080de0d73c2435e3b9960cb559475b0e369dc92302"
+    },
+    "books/awkward/chapter-3/phone-640w.webp": {
+      "bytes": 40928,
+      "sha256": "96f4b45bf70cae871ecaf0a5b8fb3f6a8b09d25817f4e90178b6d83795e5a2e5"
+    },
+    "books/awkward/chapter-3/phone-960w.webp": {
+      "bytes": 77652,
+      "sha256": "657c1d17539642c47e43e87223e94fd163ad96509a29681eb40fc221075ebc98"
+    },
+    "books/awkward/chapter-3/phone.webp": {
+      "bytes": 137184,
+      "sha256": "a7f0cf398e3ab76901512f3ea0f8a748dc343ccd6a09d3071dbedaf1512a45d8"
+    },
+    "books/awkward/chapter-4/art-640w.webp": {
+      "bytes": 40246,
+      "sha256": "4a88ed7b7b033a00e3666b334da98741c7dd58fec940fb6e2bbcec7524b36c9d"
+    },
+    "books/awkward/chapter-4/art-960w.webp": {
+      "bytes": 73838,
+      "sha256": "f9eccd8d5803777202717a5351df1095d87c23a932fe46afbe352c3ddb9b5945"
+    },
+    "books/awkward/chapter-4/art.webp": {
+      "bytes": 138876,
+      "sha256": "e4c7361b19007680fa8c8f68ce35ad782e538a9913e0530547e2e1c51a905ba0"
+    },
+    "books/awkward/chapter-4/chapter-narration.mp3": {
+      "bytes": 21433382,
+      "sha256": "e0a715a595f805a184c30b488cbe608d2b90adeffb3b873b04a2cc83a49aa157"
+    },
+    "books/awkward/chapter-4/floor-640w.webp": {
+      "bytes": 40662,
+      "sha256": "bd546bd26ec05f93057926a80b147df2e51dbb092860c74409d2ea83c43c8ae3"
+    },
+    "books/awkward/chapter-4/floor-960w.webp": {
+      "bytes": 78756,
+      "sha256": "112621d853ff56ef71c1552b33e1c6c0426d9c42e3bfc9afc3d36ab66f7a5f6c"
+    },
+    "books/awkward/chapter-4/floor.webp": {
+      "bytes": 157300,
+      "sha256": "9b47aa7174be7ce2b46ab8e3db70e0fa0c16fd6360574865919240621848b246"
+    },
+    "books/awkward/chapter-4/index.html": {
+      "bytes": 79754,
+      "sha256": "6d35cbc4024f2a1a05447e90c89042aceca15366368fac25c969614e2fb5ca35"
+    },
+    "books/awkward/chapter-4/move-640w.webp": {
+      "bytes": 67098,
+      "sha256": "3f1ba395a5a4b01af204773b18bad9e06c7fba2945b9d9f0a67f36093435a54a"
+    },
+    "books/awkward/chapter-4/move-960w.webp": {
+      "bytes": 130862,
+      "sha256": "c16cf49aacc8f02a635039cce739a4c4f3addba4bdd39d2b26b0cd6885d0f2c5"
+    },
+    "books/awkward/chapter-4/move.webp": {
+      "bytes": 238208,
+      "sha256": "11a632069df69495d3f65760e3102d07abb151d7a9b143099e8b689d5e662562"
+    },
+    "books/awkward/chapter-4/newplace-640w.webp": {
+      "bytes": 52394,
+      "sha256": "ee6d4508a32b4832b6c0a34c5b5f27f667bdf953313fa3a5e9106949dea81b65"
+    },
+    "books/awkward/chapter-4/newplace-960w.webp": {
+      "bytes": 101342,
+      "sha256": "f69a306173b2e688325d219befbaf085972bd78570506ea258473b9f982953ac"
+    },
+    "books/awkward/chapter-4/newplace.webp": {
+      "bytes": 193936,
+      "sha256": "9eb059f0b9c2ef014abb8525d0f58283012f87b38d17869272efe7c973297241"
+    },
+    "books/awkward/chapter-4/news-640w.webp": {
+      "bytes": 57828,
+      "sha256": "820a81771f6cf101f444da880d084c619ae6ccec2a2a27dae5a2692cd11438fe"
+    },
+    "books/awkward/chapter-4/news-960w.webp": {
+      "bytes": 107352,
+      "sha256": "3aea55c843db6a0fae94a9215450fe1d307bb9af0eb21a335ec2b00227d0b3e2"
+    },
+    "books/awkward/chapter-4/news.webp": {
+      "bytes": 194002,
+      "sha256": "b5789ba31b847525f6b15f418c58e7fc52f104407744963e97800a2c3adf8416"
+    },
+    "books/awkward/chapter-4/sandwiches-640w.webp": {
+      "bytes": 58432,
+      "sha256": "bc20516fd4b43319bdbb03bc18bad90b26dc59f87601a460f59c85fee598a723"
+    },
+    "books/awkward/chapter-4/sandwiches-960w.webp": {
+      "bytes": 115240,
+      "sha256": "b1b69c7a69fce02c985f653e23d2c95f16669d0334174f40cffaa88c2356a6d2"
+    },
+    "books/awkward/chapter-4/sandwiches.webp": {
+      "bytes": 217386,
+      "sha256": "83b7ef0b36da02737b094e3a31f852cfbc255341427c4d746493a6f019ceebdd"
+    },
+    "books/awkward/chapter-4/spring-640w.webp": {
+      "bytes": 71572,
+      "sha256": "8cfd751678a1f14dc11482fd8c7419cb1105e363d22fd452800ad0d5a12e5c40"
+    },
+    "books/awkward/chapter-4/spring-960w.webp": {
+      "bytes": 147898,
+      "sha256": "eb37466e9e2ccc366f74682c683bc4881eeb4667ce85e094951951df7e43c3ec"
+    },
+    "books/awkward/chapter-4/spring.webp": {
+      "bytes": 273850,
+      "sha256": "64a93432e5a9cbb87930b06938228d8df612051fe1d636a947407d49a8f703cb"
+    },
+    "books/awkward/chapter-4/viewings-640w.webp": {
+      "bytes": 56134,
+      "sha256": "8d407c6130dfad365806fd70e2ee9cca7ee7292c7a944fde1e98b5919b6e3e4d"
+    },
+    "books/awkward/chapter-4/viewings-960w.webp": {
+      "bytes": 112502,
+      "sha256": "958a7b9baa05275d307a9457b7087f1bc6e6a23e7cf1cefc2c08fdfef2e0620b"
+    },
+    "books/awkward/chapter-4/viewings.webp": {
+      "bytes": 214222,
+      "sha256": "8a1ebdec4f0f24d051ebcb0a01f9a036971457047f41b6e29fe7ab5165421559"
+    },
+    "books/awkward/chapter-5/arrival-640w.webp": {
+      "bytes": 52688,
+      "sha256": "9c9bef8c2e7b30f77cb72cd8538b38ddf3aa83ca279b66479752d9ae8f07d43a"
+    },
+    "books/awkward/chapter-5/arrival-960w.webp": {
+      "bytes": 97632,
+      "sha256": "61f60380323898f26fc30c6f4d1873f64958edb4c9a57380dc502fc44e9c9b29"
+    },
+    "books/awkward/chapter-5/arrival.webp": {
+      "bytes": 166368,
+      "sha256": "4a79233e621cb4832fd386c27f860158dbe65d37e14e6ccb8f17ca6c34f54d75"
+    },
+    "books/awkward/chapter-5/chapter-narration.mp3": {
+      "bytes": 22596980,
+      "sha256": "b2de21a1edcb769b4db0553ab4f5ca195e6a17abebd3786b053b543564ed6248"
+    },
+    "books/awkward/chapter-5/diner-640w.webp": {
+      "bytes": 51330,
+      "sha256": "3471356f7a290ebb8ba60990691a25a30f35b7617fe6e5a9535fc1fed118e7cd"
+    },
+    "books/awkward/chapter-5/diner-960w.webp": {
+      "bytes": 96840,
+      "sha256": "75039587a78afce63b49bb254d41006d4d84f9accfec75e03e0c567c7c78f3c9"
+    },
+    "books/awkward/chapter-5/diner.webp": {
+      "bytes": 172518,
+      "sha256": "f1a021483f13a64a7478a1c8bba26b34bf901d65de4fe035618170fa14add16b"
+    },
+    "books/awkward/chapter-5/hardware-640w.webp": {
+      "bytes": 41716,
+      "sha256": "d5cc8f71d215bd413783ad819a2b5f97e159557f87b2cf76fdf1e8421c6fd5e4"
+    },
+    "books/awkward/chapter-5/hardware-960w.webp": {
+      "bytes": 73040,
+      "sha256": "9139a4e1d4d9e1e3cf605f34b8b98db937c2ec304b5cc6056ddd81f36988c029"
+    },
+    "books/awkward/chapter-5/hardware.webp": {
+      "bytes": 124446,
+      "sha256": "374a46c7a2b9d78a6fc69d65755bc83ff91bdc33c39ab539872596647cb53f1e"
+    },
+    "books/awkward/chapter-5/hinge-640w.webp": {
+      "bytes": 43330,
+      "sha256": "ac6ff7c3e2269111840ca342c93c40cabc78979cd7fc0018e841476d0e289c9c"
+    },
+    "books/awkward/chapter-5/hinge-960w.webp": {
+      "bytes": 79828,
+      "sha256": "d166c81789db29c955b30d24f0ee8b7607efbd6906bfc2c0cb9ee659e617dcbe"
+    },
+    "books/awkward/chapter-5/hinge.webp": {
+      "bytes": 142426,
+      "sha256": "8d5948670e9f691f9bc89afbf8c8914f1483cee6da06d4c00eca5c76f16dad6e"
+    },
+    "books/awkward/chapter-5/index.html": {
+      "bytes": 84096,
+      "sha256": "43ce4768a84ca3e3dfa8eebc1b8d45a1ced932eaadb9bd072f3d09c64ac3e3eb"
+    },
+    "books/awkward/chapter-5/journal-640w.webp": {
+      "bytes": 40098,
+      "sha256": "07cf991627e63390004a83ffff501a3ee73ea30631ea8c30c26bce3aee260a0e"
+    },
+    "books/awkward/chapter-5/journal-960w.webp": {
+      "bytes": 74776,
+      "sha256": "7b6ca8bfdfacaa6f484f137b7db9023f3a8f566c93877881427a5cbea8e2b612"
+    },
+    "books/awkward/chapter-5/journal.webp": {
+      "bytes": 134656,
+      "sha256": "f20ea972b683bfeb190dd035a1c7b77c3ac48254c22e34222b575124b7724bca"
+    },
+    "books/awkward/chapter-5/painting-640w.webp": {
+      "bytes": 45246,
+      "sha256": "e3ff4b913d33a1a0e7df95025e184dff85e37089b579be3d1c6e7a79e612bc61"
+    },
+    "books/awkward/chapter-5/painting-960w.webp": {
+      "bytes": 85018,
+      "sha256": "f07b33bdced61a44170c4543f4a7ea51ae2cf3d91cdd6a1f797b2517212d1ad2"
+    },
+    "books/awkward/chapter-5/painting.webp": {
+      "bytes": 148948,
+      "sha256": "07af9d7adbc397038c7afe785c2fcf33c17098379811c2bde4f57801cbbaa992"
+    },
+    "books/awkward/chapter-5/repair-640w.webp": {
+      "bytes": 50010,
+      "sha256": "af455c668aaaf8a8b2914f3321ef03816b6ac4536d53477e552b84a44e3c1113"
+    },
+    "books/awkward/chapter-5/repair-960w.webp": {
+      "bytes": 93288,
+      "sha256": "dcb24e1e1f4c59e9a4dfce79c0edf94d6a36db6c76109974252379a3fc938bc3"
+    },
+    "books/awkward/chapter-5/repair.webp": {
+      "bytes": 165114,
+      "sha256": "126c37a4aa42788f7003d3dce25fd8671465afbccf279440e200fe8666e0b43f"
+    },
+    "books/awkward/chapter-5/twins-640w.webp": {
+      "bytes": 62910,
+      "sha256": "94c98e4ba6cc46beab34b4af8aa7a2f55bcac3163f449c8c2679677c26eca42c"
+    },
+    "books/awkward/chapter-5/twins-960w.webp": {
+      "bytes": 122922,
+      "sha256": "471c516d45d3468d89709afc7463fd41e68af85f28551c0026c865e9eab66760"
+    },
+    "books/awkward/chapter-5/twins.webp": {
+      "bytes": 212590,
+      "sha256": "83bc1bec71d5f4aa8c5046ede567c8a0fca160c8f9998b5351f031ccf56ca6a0"
+    },
+    "books/awkward/chapter-6/chapter-narration.mp3": {
+      "bytes": 17705499,
+      "sha256": "d3e58db2664de182731d10e852ca0762a70daf55747061026e33da9be814911b"
+    },
+    "books/awkward/chapter-6/christmas-640w.webp": {
+      "bytes": 51288,
+      "sha256": "4fe1f01ed2484529c3958388a1992b8263a4b755bc7fcf5987f5bf62729e8d43"
+    },
+    "books/awkward/chapter-6/christmas-960w.webp": {
+      "bytes": 94772,
+      "sha256": "41f7979609b4b5c8fdd2ca60b39e61891d0455be3b98c7030b19921a64fe85a8"
+    },
+    "books/awkward/chapter-6/christmas.webp": {
+      "bytes": 164822,
+      "sha256": "9af29557bc7b2f81f1fa0c58355e5f58f67bd30db7172283ff0b2e7dbfed70e6"
+    },
+    "books/awkward/chapter-6/grandma-640w.webp": {
+      "bytes": 56450,
+      "sha256": "c9615412bf51623dfa1fca789a24a3609511b92ab5a08c746ebc7fa41ab179fe"
+    },
+    "books/awkward/chapter-6/grandma-960w.webp": {
+      "bytes": 106742,
+      "sha256": "2d2817ce0f33c1a05d218ae7340e81de458cf0e5d262b5f52596c5d135c5a677"
+    },
+    "books/awkward/chapter-6/grandma.webp": {
+      "bytes": 190806,
+      "sha256": "ed672703367c6fd47bcbe6c17e18da0283e002d16cd03c26e40cbcb84892f05d"
+    },
+    "books/awkward/chapter-6/index.html": {
+      "bytes": 96625,
+      "sha256": "991605b8164129fcf22f149ce661f41ccb40989c13acf2dcc23f036a0a0cbcbe"
+    },
+    "books/awkward/chapter-6/napkins-640w.webp": {
+      "bytes": 47614,
+      "sha256": "bb4cbb0de7e107dae4a4e86497482a17805de54b62709bf3e94881bf167d0175"
+    },
+    "books/awkward/chapter-6/napkins-960w.webp": {
+      "bytes": 85302,
+      "sha256": "d3124823bcf0c88d2f5cbbda5ca6f14dad979e6b6cf0045091d062c70362b4ae"
+    },
+    "books/awkward/chapter-6/napkins.webp": {
+      "bytes": 146756,
+      "sha256": "a0bee00924e52e222742c28a56c43cd71ab0974fa272d62ecb4dfc68563157e9"
+    },
+    "books/awkward/chapter-6/old-yellar-640w.webp": {
+      "bytes": 49324,
+      "sha256": "ee80700bb3b7a9c6298727203acc19d953307a7d9f5b745929a7786646b80030"
+    },
+    "books/awkward/chapter-6/old-yellar-960w.webp": {
+      "bytes": 92440,
+      "sha256": "b680059d6411a5f76d74b4cf0d06cdfea45e4628ea5fc29a2e649fe1857713bf"
+    },
+    "books/awkward/chapter-6/old-yellar.webp": {
+      "bytes": 162208,
+      "sha256": "10dcf0ac7a26c20ba8cb9126cf5b3fa4c041c4b6be1b0fb00890fb477834516c"
+    },
+    "books/awkward/chapter-6/road-640w.webp": {
+      "bytes": 79578,
+      "sha256": "7970a14d35bb6bc36ea61831da768225dc62cbb4b0c0f0c8e4197c7d661a5d76"
+    },
+    "books/awkward/chapter-6/road-960w.webp": {
+      "bytes": 168138,
+      "sha256": "da8ebc002187fcfe6b2cda6ac9dcb6ef7e65fdc17186277c1fbcfd0516997702"
+    },
+    "books/awkward/chapter-6/road.webp": {
+      "bytes": 296620,
+      "sha256": "846a402f20dd074042a3282e72b6f538eefe008c6ae3b1e83bcc04b6235e9fab"
+    },
+    "books/awkward/chapter-6/school-640w.webp": {
+      "bytes": 41436,
+      "sha256": "a8b811b8c4466bab2748dc10c211a81c4552a2c855b45266ff62cf76ccd47fd2"
+    },
+    "books/awkward/chapter-6/school-960w.webp": {
+      "bytes": 72806,
+      "sha256": "78a32621c325b43aa42ce2d991be50ff81dff8e33613b46227ab01b70f46413b"
+    },
+    "books/awkward/chapter-6/school.webp": {
+      "bytes": 127378,
+      "sha256": "7642887aa3ce7e73b1c19e19f91f4e29a5a9b8c69a9d581ddc1bb9f34c83affa"
+    },
+    "books/awkward/chapter-7/blue-counters-640w.webp": {
+      "bytes": 42938,
+      "sha256": "b6e83df3efd39ee7acec62772f5c8cf27ffc28af3ece8ce66bce0ee21e6b5871"
+    },
+    "books/awkward/chapter-7/blue-counters.webp": {
+      "bytes": 74688,
+      "sha256": "ad2076a7a44716cf8e2b03e9e24e183a68e77298bcebb4ada2b10a42779df197"
+    },
+    "books/awkward/chapter-7/chapter-narration.mp3": {
+      "bytes": 21208102,
+      "sha256": "c6b93d88669a5dbd338192d6af3969bd1840f08ef60876daecd20e1e2ada2f34"
+    },
+    "books/awkward/chapter-7/first-morning-640w.webp": {
+      "bytes": 50324,
+      "sha256": "34f75deaa5b70870c5fc1eaa62df287feab647df06008184234d9bcda4ba5a19"
+    },
+    "books/awkward/chapter-7/first-morning.webp": {
+      "bytes": 88684,
+      "sha256": "22e68199268aa8b3259fd5d4e312312cc3053936c43c3f50598bde1ed28e3378"
+    },
+    "books/awkward/chapter-7/index.html": {
+      "bytes": 107664,
+      "sha256": "67aef22634ca30378c4d82616085595dac2c1b1147934990616b6e72454720a5"
+    },
+    "books/awkward/chapter-7/old-yellar-640w.webp": {
+      "bytes": 42854,
+      "sha256": "6b282fc060d028a9e6a0b17765d4f0655581102ce52381338d76dccd781f50c1"
+    },
+    "books/awkward/chapter-7/old-yellar.webp": {
+      "bytes": 76138,
+      "sha256": "3f74ca2dde0f64b759b6e4f1183ff269f56941d6689c2ad2f382ce835e83b45c"
+    },
+    "books/awkward/chapter-7/playground-640w.webp": {
+      "bytes": 60910,
+      "sha256": "3cde2f2fb559ed781feb8850eda87a36d5fa991b44ba3c628dd3f7e572929975"
+    },
+    "books/awkward/chapter-7/playground.webp": {
+      "bytes": 101044,
+      "sha256": "ac07fb6b991475bb33c47228e9ff49c6eb8a402254f871f37d1f32392a84e3ac"
+    },
+    "books/awkward/chapter-7/quiet-office-640w.webp": {
+      "bytes": 38480,
+      "sha256": "5a56bea4356397b46178fc067123630a387cffd981fd0ec719efd3ad4f51f701"
+    },
+    "books/awkward/chapter-7/quiet-office.webp": {
+      "bytes": 68854,
+      "sha256": "d7a0e0b76a510671289131c958a370d70b7df37ab19e322cbef90c5fee25ab77"
+    },
+    "books/awkward/chapter-7/quirky-cafe-640w.webp": {
+      "bytes": 50134,
+      "sha256": "d2fc30a8b81d6b901eb89f207ffa69224918b8d5ded3a92935f1a3b565214d1f"
+    },
+    "books/awkward/chapter-7/quirky-cafe.webp": {
+      "bytes": 87818,
+      "sha256": "0f5d9452269596921ea8e13f0558b143801fb41133e7d51f85cbc9491689e838"
+    },
+    "books/awkward/chapter-7/spring-640w.webp": {
+      "bytes": 50078,
+      "sha256": "19f0874b950d9761e59255ddd8ce1c8d16866eb8a96d3ac7673102621e68c43a"
+    },
+    "books/awkward/chapter-7/spring.webp": {
+      "bytes": 86068,
+      "sha256": "21128a57163b64a99724a30ab3ad82a3c5c0390693b3ae99005196ff20492e06"
+    },
+    "books/awkward/chapter-7/sunset-640w.webp": {
+      "bytes": 48494,
+      "sha256": "6a8cbc26c27dc806a94e9072b7e61a233a7a6c4593ae34d2ef07149766544ffe"
+    },
+    "books/awkward/chapter-7/sunset.webp": {
+      "bytes": 85484,
+      "sha256": "1401afa7230de9430c1be97fb9ad1388633b652a4922f60971a818ff725b2d3d"
+    },
+    "books/awkward/chapter-8/chapter-narration.mp3": {
+      "bytes": 21053039,
+      "sha256": "5efd8aaefb0c35fe6e1dd6026984a8b1c9474eee0eacaa5878213c28db462bf3"
+    },
+    "books/awkward/chapter-8/family-burgers-640w.webp": {
+      "bytes": 58810,
+      "sha256": "250796e284ccb1b62300ffbc7c37e06153b9b7fe639b9f0ac921fcc48a2f42b7"
+    },
+    "books/awkward/chapter-8/family-burgers.webp": {
+      "bytes": 98058,
+      "sha256": "45995f27219f529aa19b1026ff8bddfc817b66d8e16bce3653f1440700302fdc"
+    },
+    "books/awkward/chapter-8/index.html": {
+      "bytes": 115758,
+      "sha256": "c3a16b171247ade25a2e1aa6990ec761b17e4092ec2e955cf9a73fa8c0a69978"
+    },
+    "books/awkward/chapter-8/lake-superior-640w.webp": {
+      "bytes": 69314,
+      "sha256": "6c809a7f21bc19fe1ec8b9e587222989f66c38d113630184c1755ab550717289"
+    },
+    "books/awkward/chapter-8/lake-superior.webp": {
+      "bytes": 121628,
+      "sha256": "0afc14e1ec862546cb1736918d91580d8e95fb02c21244f963a73e45aed91e89"
+    },
+    "books/awkward/chapter-8/nanny-tea-640w.webp": {
+      "bytes": 55426,
+      "sha256": "12ca5d7a620b3fbf132800c4a959537a267fce3b064be70af76c5c7dcae30278"
+    },
+    "books/awkward/chapter-8/nanny-tea.webp": {
+      "bytes": 91928,
+      "sha256": "cfe16c4065e1ba18d1b5e4489e39da264f73ff7341e8fe32a4c400eaadf9d244"
+    },
+    "books/awkward/chapter-8/quirky-cafe-640w.webp": {
+      "bytes": 59602,
+      "sha256": "2a3317b76d9eeec6d8e7dcdf0fcf7c1bfb9a8a02eac8a31ad3bb9690a78b5f55"
+    },
+    "books/awkward/chapter-8/quirky-cafe.webp": {
+      "bytes": 99684,
+      "sha256": "9fa9d039ae1c0dd578e0d3e17448db4b03a2b52574d2f503614f4e7847820e07"
+    },
+    "books/awkward/chapter-8/rainy-apartment-640w.webp": {
+      "bytes": 52928,
+      "sha256": "c588ef272a167122290de5ab1a7cb2f86660112bd43233433612524337dc8749"
+    },
+    "books/awkward/chapter-8/rainy-apartment.webp": {
+      "bytes": 89726,
+      "sha256": "52a2ff6475ef9b58120139f2429cfaf438124424e7437eb0c91261ecf79d2348"
+    },
+    "books/awkward/chapter-8/red-paper-640w.webp": {
+      "bytes": 45580,
+      "sha256": "60a1b095c405616c4534a487bf365ad63953413cee519ecd5b577beae00652b1"
+    },
+    "books/awkward/chapter-8/red-paper.webp": {
+      "bytes": 77572,
+      "sha256": "082b680c2d130a830308639dec0487a27449d714bcffe1ea8bb12ab8b9457165"
+    },
+    "books/awkward/chapter-8/school-return-640w.webp": {
+      "bytes": 45958,
+      "sha256": "12fa333a679aad25ac83c775cc313f4332c69ccccc3666021618bbfd4c05603c"
+    },
+    "books/awkward/chapter-8/school-return.webp": {
+      "bytes": 74896,
+      "sha256": "5b3add90f16ecf43bf13d36376f6518b21d45499d271117f7862d55878a72de5"
+    },
+    "books/awkward/chapter-8/staff-meeting-640w.webp": {
+      "bytes": 36508,
+      "sha256": "ef39b195bfb9234f65a64b25d2abea5ac42cc30ad072d0e94c8087a47f436f69"
+    },
+    "books/awkward/chapter-8/staff-meeting.webp": {
+      "bytes": 61622,
+      "sha256": "658fe6e5724e88c80fac828be829be3e70231a668c3ff7314963d72a1ffa0517"
+    },
+    "books/awkward/chapter-9/autumn-car-640w.webp": {
+      "bytes": 56446,
+      "sha256": "b7cec062771c2b85f76ad8aa0a6e6ba93a88c912e7b54f79d9474f0a918df107"
+    },
+    "books/awkward/chapter-9/autumn-car.webp": {
+      "bytes": 100286,
+      "sha256": "605c5d98fedda99d55684932d000bbc360c5ee88b367bff1a9baf5fb2c08991d"
+    },
+    "books/awkward/chapter-9/birthday-640w.webp": {
+      "bytes": 68066,
+      "sha256": "a7ac757e13e7f8380c630e6cc090f00939d293cf33548a0b6e7dca6fdcf7f09a"
+    },
+    "books/awkward/chapter-9/birthday.webp": {
+      "bytes": 116680,
+      "sha256": "ec112e86ec9b5b958ec44a61c12f4b2919c31e349c0d29b4435386d8c054c3db"
+    },
+    "books/awkward/chapter-9/chapter-narration.mp3": {
+      "bytes": 24935148,
+      "sha256": "72859c74385585b02d8595f8c0a89b74c6975adaf6f951213ee80ac12b79f43f"
+    },
+    "books/awkward/chapter-9/christmas-table-640w.webp": {
+      "bytes": 59522,
+      "sha256": "f6fa2df19982fd225f22c1ed83a6cb1478afe495a95c28c5a5f504619c39e1b1"
+    },
+    "books/awkward/chapter-9/christmas-table.webp": {
+      "bytes": 104608,
+      "sha256": "b4b5aef5f53bb768da1f9d7a0537198f877545c6b406f354530ec8d2e64dc1b8"
+    },
+    "books/awkward/chapter-9/dance-friends-640w.webp": {
+      "bytes": 37936,
+      "sha256": "3624e7a28f462e851ec3e6f08757b60a79ae9ba9cb463e9b1f05f033d62953c6"
+    },
+    "books/awkward/chapter-9/dance-friends.webp": {
+      "bytes": 65332,
+      "sha256": "3ee7aa263c6d51316cb54f48f8ffa39a4373f1f990fdd4af3dfe8504c3fa4fdd"
+    },
+    "books/awkward/chapter-9/evening-table-640w.webp": {
+      "bytes": 47686,
+      "sha256": "394c0aff4d23454a725f2c49044a1de116fd44102c8817aa8ee58ad952933d4a"
+    },
+    "books/awkward/chapter-9/evening-table.webp": {
+      "bytes": 85922,
+      "sha256": "5adb8bd87d8995ceeea03779c0eed03e17bccd65cb80fb29ee405c1ead89d46d"
+    },
+    "books/awkward/chapter-9/index.html": {
+      "bytes": 134865,
+      "sha256": "86ebb1b2189aef9ebcce6baa6ca4d2c4d3cf21bd80141767fd096413bb0e74ee"
+    },
+    "books/awkward/chapter-9/interview-640w.webp": {
+      "bytes": 33616,
+      "sha256": "a6cf99d5b5c76922695c39f05c26adedb9e861c5fc333ad004b7b01bbd73e576"
+    },
+    "books/awkward/chapter-9/interview.webp": {
+      "bytes": 59924,
+      "sha256": "138172e7084d73a8a2c27e3101228d134e713a546a5b7e59df489000fe1c8f94"
+    },
+    "books/awkward/chapter-9/river-walk-640w.webp": {
+      "bytes": 57868,
+      "sha256": "3885365fc630ba99adeb61b2bb90a597a7242f46a3d4215534ea4c8d40d90cf5"
+    },
+    "books/awkward/chapter-9/river-walk.webp": {
+      "bytes": 102796,
+      "sha256": "710fb4c316dcb57a505ac2ebbc0b375aa318836cd0f838b5fda5faafd3d979b9"
+    },
+    "books/awkward/chapter-9/theo-drawing-640w.webp": {
+      "bytes": 50658,
+      "sha256": "86b081907563886897f2d3855350d2fe0ee8cf9bad23aeb458feee934694a91f"
+    },
+    "books/awkward/chapter-9/theo-drawing.webp": {
+      "bytes": 91574,
+      "sha256": "57e6a3dbc2be82a81246e20e0c29e66880e300724c8dcf6c32f4184cb66388fa"
+    },
+    "books/awkward/chapter-narration-expanded.mp3": {
+      "bytes": 15479971,
+      "sha256": "7783d94774e86049b74c3a743973150be7de71a08514432d0aeffb505505f759"
+    },
+    "books/awkward/contents/index.html": {
+      "bytes": 5398,
+      "sha256": "cf315e8f99ed1d58860d8c96efb991413319e5a61bdcb4765bff292082cbdf08"
+    },
+    "books/awkward/family-lunch-640w.webp": {
+      "bytes": 67714,
+      "sha256": "91f9cf64349f71fb397dd91a9f12be5c308ac3b63f5e949053eaa969df5d60c1"
+    },
+    "books/awkward/family-lunch-960w.webp": {
+      "bytes": 138930,
+      "sha256": "eeb78360a454bb31e7d22946883f5cfd21cc8a65e35fb52518d73e19c0121ea4"
+    },
+    "books/awkward/family-lunch.webp": {
+      "bytes": 260242,
+      "sha256": "1dcc204a6435588b33303e77cbaaf27aa434cf5b64f9276b022c30a76475f05b"
+    },
+    "books/awkward/index.html": {
+      "bytes": 57024,
+      "sha256": "feae3eba9fc9c456d4b9723137284a1ccf44b8fd0e15178b5017c8596f50d00b"
+    },
+    "books/awkward/lake-superior-640w.webp": {
+      "bytes": 71254,
+      "sha256": "165569967a96421c382995cb6f3531edeae84671ba2494d226d976caf2761649"
+    },
+    "books/awkward/lake-superior-960w.webp": {
+      "bytes": 142400,
+      "sha256": "4c385391b9924277a261ee52b6832e95470590cb419be4ebe04bbc19a44942fb"
+    },
+    "books/awkward/lake-superior.webp": {
+      "bytes": 259414,
+      "sha256": "ca8cea4dd2dd182ce9dc62b4c61dd490cb7b0b11865c8dc3c5e6610efc9c83ea"
+    },
+    "books/awkward/quiet-apartment-640w.webp": {
+      "bytes": 38114,
+      "sha256": "08c1bce131202adff8f7eb5609dea6f464be945c09bddeb2dfcf9718472fb7d1"
+    },
+    "books/awkward/quiet-apartment-960w.webp": {
+      "bytes": 75828,
+      "sha256": "35c6d799f5692831a07b763e6302a82dc049a4d8f020fa4b5b78e36d5920f4d1"
+    },
+    "books/awkward/quiet-apartment.webp": {
+      "bytes": 153258,
+      "sha256": "96413869c4ca666f67935070e62511f337e8cbf2386adc7ae3577ca645fcbe0d"
+    },
+    "books/awkward/reader.js": {
+      "bytes": 8911,
+      "sha256": "d7fa898fcad42e797555c11acd5869db4fff30f273293a24625e23f37223faca"
+    },
+    "books/awkward/reading-layout.css": {
+      "bytes": 6731,
+      "sha256": "e87731dabd5721e63fbe1f48e198e56ff2a6bc5fb21d26e1ef4c5f1867888307"
+    },
+    "books/awkward/reading-position.js": {
+      "bytes": 2106,
+      "sha256": "047945931c142ad1b26f4fe7b861c47b561c300754f3a91846ffe4d0e17374ef"
+    },
+    "contact/index.html": {
+      "bytes": 2045,
+      "sha256": "233f78f145ec2a097481343fa24f61a186b8e84ceb8709f54b36ecfcab986ffb"
+    },
+    "covers/boy-own-rules-360w.webp": {
+      "bytes": 67994,
+      "sha256": "12a29cc3ae4c5bc0867eee686a3c0f04d2ac1656b3b6d68d0eeeebd2a1ba06d3"
+    },
+    "covers/boy-own-rules-560w.webp": {
+      "bytes": 129886,
+      "sha256": "1c7df67a6f4993d7fe4546d2dc68d2db79929532f7e1ab84cb8dff412b7eaacd"
+    },
+    "covers/boy-own-rules.webp": {
+      "bytes": 280632,
+      "sha256": "7a175ea40491c55cfe4b90f8177733cab7c3c4b6545ad028c249adfa9b7c7242"
+    },
+    "covers/children-in-room-32-360w.webp": {
+      "bytes": 63502,
+      "sha256": "84ca0aa37df30c38df9c3efc8d42061829f5556192f948d12910aa0b07638ec6"
+    },
+    "covers/children-in-room-32-560w.webp": {
+      "bytes": 123894,
+      "sha256": "c6697802d139f82f846ed94298a2a3cd5f48a7fdf44e09924e69ff9d740a3c25"
+    },
+    "covers/children-in-room-32.webp": {
+      "bytes": 276696,
+      "sha256": "c331170ca717c1cd565ef9e2bfe39ed60429aee8dbc02bfdb1b84f3f41a92cae"
+    },
+    "covers/girl-everyone-thought-was-fine-360w.webp": {
+      "bytes": 53688,
+      "sha256": "2b97f21e71a409b0a54cae88c1366f78ceabcf4a1a7013b17c823dbccaab0640"
+    },
+    "covers/girl-everyone-thought-was-fine-560w.webp": {
+      "bytes": 106594,
+      "sha256": "bb4b4af769ee2265df8c8c921328d462d13fbcd4112807c47bc25d0ba459e4c4"
+    },
+    "covers/girl-everyone-thought-was-fine.webp": {
+      "bytes": 231654,
+      "sha256": "592b15179ae840a3a5d61f95a64cc8ad97c4418babc2cd43dcd98aaaad1eb6d2"
+    },
+    "covers/little-voice-wait-360w.webp": {
+      "bytes": 65632,
+      "sha256": "7064ed80dacc81acb05d88fe5417213cf68d4e09dad84649cdd975490942c4cb"
+    },
+    "covers/little-voice-wait-560w.webp": {
+      "bytes": 123150,
+      "sha256": "594f0d28d49d963628e9069b83abceed2eb7aa7de5dcb44bf0952a21f1c291be"
+    },
+    "covers/little-voice-wait.webp": {
+      "bytes": 245546,
+      "sha256": "26f41f487950b2adc9352187cbdee1bd245dc289c52c860ba7bac1ee3eb86c16"
+    },
+    "covers/what-if-something-goes-wrong-360w.webp": {
+      "bytes": 53276,
+      "sha256": "88ac35fb720f6cbacfd4a938d6db35ee1e7e283fe271493e06b56127050ca9cf"
+    },
+    "covers/what-if-something-goes-wrong-560w.webp": {
+      "bytes": 100216,
+      "sha256": "44ce397846cd79e07528f4cfe33bf5870765c486ae29fff8bfb77e761cd93fa5"
+    },
+    "covers/what-if-something-goes-wrong.webp": {
+      "bytes": 211160,
+      "sha256": "77c4e0f24054d34c6eab54b8119e64c8ef299955e2bc5e1447deb6eae2c3b78d"
+    },
+    "covers/whose-responsibility-360w.webp": {
+      "bytes": 36720,
+      "sha256": "4271f8b6953fd528add8fdda08811bbc5a109de9dd6245b7f0b1f8f7af3ccb53"
+    },
+    "covers/whose-responsibility-560w.webp": {
+      "bytes": 71956,
+      "sha256": "e87c7c90204dcc2bff0a3a8b33a7eeeba4b45c0dd8702854a16b89f7fa2cc933"
+    },
+    "covers/whose-responsibility.webp": {
+      "bytes": 173658,
+      "sha256": "a5b50321fc4019737f982da024ee99154becf2dd94cc0625b52e854bab1e7fe9"
+    },
+    "index.html": {
+      "bytes": 7352,
+      "sha256": "a382335132503fa09fd1727f2dbf0eba30e282cc6c4b40d4ca8c14f9b8c7854f"
+    },
+    "styles/bookshelf.css": {
+      "bytes": 7224,
+      "sha256": "fa4d85ed3bdb86f422d6bd1c5ec12bbf4bef985a0120d6661f41e731adb5b6be"
+    },
+    "styles/contact.css": {
+      "bytes": 2988,
+      "sha256": "4f356f25518689e16b23d4ea50766cbcbe973ae717089686f34e58d7d9e13eef"
+    },
+    "styles/contents.css": {
+      "bytes": 4787,
+      "sha256": "fecaddcd7084c263719a6a493dd8f3270203c204660ab81719329d7df54152ce"
+    },
+    "styles/reader.css": {
+      "bytes": 11588,
+      "sha256": "661fab8e5f453f1f65736daeb21dbf44bf521501aa2fd58d79859257f3e5e066"
+    },
+    "styles/theme.css": {
+      "bytes": 2149,
+      "sha256": "463f8243d66949be5af8a6b120e493518099dd75c58a939910ba476df18e2ca1"
+    }
+  }
+}
